@@ -6,9 +6,22 @@
   <title>권나연 · Nayeon Kwon</title>
   <meta name="description" content="헬스케어 AI 연구 - 인간 행동·뇌파 실험, 임상·유전체 분석, 생체신호·음성 모델, 에이전트·LLM 시스템">
   <link rel="stylesheet" href="assets/style.css">
+  <script>
+    // 저장된 언어가 있으면 화면이 그려지기 전에 적용 (없으면 브라우저 언어를 따름)
+    (function () {
+      var l = null;
+      try { l = localStorage.getItem("lang"); } catch (e) {}
+      if (!l) l = (navigator.language || "ko").toLowerCase().indexOf("ko") === 0 ? "ko" : "en";
+      document.documentElement.lang = l;
+    })();
+  </script>
 </head>
 <body>
 
+<button id="langbtn" class="langbtn" type="button" aria-label="Switch language">EN</button>
+
+<!-- ================================================================ 한국어 -->
+<div class="l-ko">
 <header class="top">
   <div class="wrap">
     <p class="eyebrow">Research</p>
@@ -129,6 +142,145 @@
 <footer class="wrap foot">
   <p>최근 수정 2026-12-19</p>
 </footer>
+</div>
+
+<!-- ================================================================ English -->
+<div class="l-en">
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Research</p>
+    <h1>Nayeon Kwon</h1>
+    <p class="lead">Healthcare AI research - human behavior and EEG experiments, clinical and genomic analysis, biosignal and speech models, agent and LLM systems</p>
+    <nav class="links">
+      <a href="https://github.com/9kwon">GitHub</a>
+      <a href="mailto:9kwon@kist.re.kr">Email</a>
+      <a href="#projects-en">Projects</a>
+      <a href="#publications-en">Publications</a>
+      <a href="#patents-en">Patents</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="about-en">
+    <h2>About</h2>
+    <ul class="plain">
+      <li>Human behavioral experiments and EEG; genomic and clinical cohort analysis (Ph.D.)</li>
+      <li>Design, training and validation of deep learning models on real-world biosignal, speech and wearable data</li>
+      <li>A parallel multi-agent harness on a local LLM that keeps sensitive data on the device</li>
+      <li>A clinical trial eligibility harness and its evaluation framework, built under a fixed LLM and cost and time limits</li>
+    </ul>
+  </section>
+
+  <section id="projects-en">
+    <h2>Projects</h2>
+
+    <h3 class="group">Human behavior and EEG</h3>
+    <article class="item">
+      <h4>Speech perception studied with behavioral experiments and EEG</h4>
+      <p class="meta">Master's research · behavioral experiments · EEG (ERP) · oral presentation, ILA 2017</p>
+      <p>An EEG experiment measuring MMN and LDN responses to the /r/-/l/ contrast spoken in different English accents, and a behavioral experiment on stress-based word segmentation in children.</p>
+    </article>
+
+    <h3 class="group">Clinical and genomic data</h3>
+    <article class="item">
+      <h4>Stress-prone personality and genetic risk as predictors of hypertension</h4>
+      <p class="meta">Doctoral dissertation · KoGES community cohort · 16-year follow-up</p>
+      <p>Combined Type A personality, perceived stress and a weighted genetic risk score (wGRS) to analyze incident hypertension. Quantified each factor's contribution with SEM, GWAS, survival analysis (CoxPH), machine learning and SHAP.</p>
+    </article>
+
+    <h3 class="group">Biosignal and speech models</h3>
+    <article class="item">
+      <h4>Disease diagnosis from ECG images</h4>
+      <p class="meta">Biomedical Signal Processing and Control (2025) · first author</p>
+      <p>A lightweight ResNet that distinguishes COVID-19 from influenza using short electrocardiogram images.</p>
+      <p class="more"><a href="https://github.com/9kwon/COVID-19-and-flu-diagnosis-from-short-ECG">Code</a></p>
+    </article>
+    <article class="item">
+      <h4>Stress detection from gaze sway</h4>
+      <p class="meta">IEEE Access (2026) · co-first author</p>
+      <p>Defines the small sway of the gaze during fixation as a feature and uses it to detect stress without contact.</p>
+    </article>
+    <article class="item">
+      <h4>Muscle fatigue detection from sEMG and IMU</h4>
+      <p class="meta">Sensors (2025) · co-author</p>
+      <p>Fatigue detection that combines surface EMG and inertial sensor signals in a CNN-LSTM-Attention model.</p>
+    </article>
+    <article class="item">
+      <h4>Mental health assessment from heterogeneous data</h4>
+      <p class="meta">Acta Psychologica (2025) · first author</p>
+      <p>Tested whether combining self-report questionnaires with laboratory ECG and 14 days of wearable records improves the accuracy of mental health assessment.</p>
+    </article>
+    <article class="item">
+      <h4>Screening for depressive symptoms from speech</h4>
+      <p class="meta">Under review · first author</p>
+      <p>A minimal-collection design that screens for depressive symptoms from five spoken words recorded daily on a smartphone, validated in a real-world setting.</p>
+      <p class="more"><a href="https://github.com/9kwon/five-word-speech-depression-classification">Code</a></p>
+    </article>
+
+    <h3 class="group">Independent research · agent and LLM harnesses</h3>
+    <article class="item">
+      <h4>Loss of contingency and the emergence of helplessness-like behavior in an RL agent</h4>
+      <p class="meta">Oct 2026 · study design (implementation: Claude Code)</p>
+      <p>Uses a yoked-control design to observe how experience in which actions no longer affect outcomes changes later voluntary action initiation, in a minimal learning agent with no language knowledge.</p>
+    </article>
+    <article class="item">
+      <h4>Parallel multi-agent harness on a local LLM</h4>
+      <p class="meta">Nov 2026 · design (implementation: Claude Code)</p>
+      <p>A mental health risk assessment system in which local LLM agents each handle one of four modalities (acoustic, lexical, longitudinal variability, sleep), combined through a tool validation gate, deterministic weighted voting and an abstention rule.</p>
+    </article>
+    <article class="item">
+      <h4>LLM harness for clinical trial eligibility</h4>
+      <p class="meta">Participating in the IEEE ICHI 2027 Patient-Trial Matching Challenge · design (implementation: Claude Code)</p>
+      <p>The LLM turns inclusion and exclusion criteria into executable specifications, and code validates and runs them. Includes an evaluation framework that works within cost and time limits.</p>
+      <p class="more">Code to be released in January 2027</p>
+    </article>
+  </section>
+
+  <section id="publications-en">
+    <h2>Publications</h2>
+    <ol class="pubs">
+      <li><span class="role">First author</span> COVID-19 and flu diagnosis from short electrocardiogram images using a residual neural network. <i>Biomedical Signal Processing and Control</i>, 103, 107408 (2025).</li>
+      <li><span class="role">First author</span> Enhancing the accuracy of mental health assessments through the integration of self-report and objective measures. <i>Acta Psychologica</i>, 259, 105432 (2025).</li>
+      <li><span class="role">Co-first author</span> Gaze Sway-Based Stress Detection: A Non-Contact Approach Using Eye Movement Analysis. <i>IEEE Access</i>, 14, 75975-75991 (2026).</li>
+      <li><span class="role">Co-author</span> A Multimodal Fatigue Detection System Using sEMG and IMU Signals with a Hybrid CNN-LSTM-Attention Model. <i>Sensors</i>, 25(11), 3309 (2025).</li>
+      <li><span class="role">First author</span> Smartphone-based detection of depressive symptoms from five daily spoken words in active-duty police officers: development and internal validation study. <span class="status">Under review</span></li>
+      <li><span class="role">First author</span> A multimodal wearable dataset of police officers with momentary stress reports. <span class="status">Submitted</span></li>
+    </ol>
+  </section>
+
+  <section id="patents-en">
+    <h2>Patent applications (Korea)</h2>
+    <ul class="plain">
+      <li>Method and apparatus for screening depressive symptoms (2026)</li>
+      <li>Apparatus and method for personalized stress management based on biosignals, using the user's psychological disposition and work environment information (2026)</li>
+      <li>System and method for monitoring pain and health status in animals using contactless multimodal sensors (2025)</li>
+      <li>Method for monitoring stress using gaze information (2024)</li>
+      <li>System for diagnosing infectious respiratory diseases based on biosignals (2024)</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="wrap foot">
+  <p>Last updated 2026-12-19</p>
+</footer>
+</div>
+
+<script>
+  (function () {
+    var btn = document.getElementById("langbtn");
+    function show() { btn.textContent = document.documentElement.lang === "ko" ? "EN" : "한국어"; }
+    btn.addEventListener("click", function () {
+      var next = document.documentElement.lang === "ko" ? "en" : "ko";
+      document.documentElement.lang = next;
+      try { localStorage.setItem("lang", next); } catch (e) {}
+      show();
+    });
+    show();
+  })();
+</script>
 
 </body>
 </html>

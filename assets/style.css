@@ -77,3 +77,16 @@ ol.pubs li { margin: 10px 0; font-size: 15px; }
 @media print {
   .links { display: none; }
 }
+
+/* 언어 전환: <html lang>이 ko면 한국어 구획만, en이면 영어 구획만 보입니다 */
+html[lang="ko"] .l-en { display: none; }
+html[lang="en"] .l-ko { display: none; }
+.langbtn {
+  position: fixed; top: 14px; right: 16px; z-index: 10;
+  font: inherit; font-size: 13px; font-weight: 700;
+  color: var(--accent); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 999px;
+  padding: 4px 14px; cursor: pointer;
+}
+.langbtn:hover { background: var(--chip); }
+@media print { .langbtn { display: none; } }
