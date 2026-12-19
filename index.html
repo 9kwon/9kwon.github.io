@@ -1,4 +1,134 @@
----
-layout: home
-author_profile: true
----
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>권나연 · Nayeon Kwon</title>
+  <meta name="description" content="헬스케어 AI 연구 - 인간 행동·뇌파 실험, 임상·유전체 분석, 생체신호·음성 모델, 에이전트·LLM 시스템">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Research</p>
+    <h1>권나연 <span class="en">Nayeon Kwon</span></h1>
+    <p class="lead">헬스케어 AI 연구 - 인간 행동·뇌파 실험, 임상·유전체 분석, 생체신호·음성 모델, 에이전트·LLM 시스템</p>
+    <nav class="links">
+      <a href="https://github.com/9kwon">GitHub</a>
+      <a href="mailto:9kwon@kist.re.kr">Email</a>
+      <a href="#projects">프로젝트</a>
+      <a href="#publications">논문</a>
+      <a href="#patents">특허</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="about">
+    <h2>소개</h2>
+    <ul class="plain">
+      <li>인간 행동 실험과 EEG, 유전체·임상 코호트 분석 수행 (이학박사)</li>
+      <li>생체신호·음성·웨어러블 등 실세계 데이터로 딥러닝 모델 설계·학습·검증</li>
+      <li>민감 데이터를 장비 밖으로 보내지 않는 로컬 LLM 병렬 멀티에이전트 하네스 구축</li>
+      <li>지정 LLM과 비용·시간 한도 아래 임상시험 자격 판정 하네스와 평가(eval) 체계 구축</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>프로젝트</h2>
+
+    <h3 class="group">인간 행동·뇌파</h3>
+    <article class="item">
+      <h4>인간 행동·EEG 기반 음성 지각 연구</h4>
+      <p class="meta">석사 과정 · 행동 실험 · EEG(ERP) · ILA 2017 구두 발표</p>
+      <p>억양이 다른 영어 화자의 /r/-/l/ 대립을 듣는 동안의 뇌파(MMN·LDN)를 측정한 실험과, 아동의 강세 기반 단어 분절 행동 실험.</p>
+    </article>
+
+    <h3 class="group">임상·유전체</h3>
+    <article class="item">
+      <h4>고혈압의 예측 인자로서 스트레스에 민감한 성격과 유전적 위험도</h4>
+      <p class="meta">박사학위논문 · KoGES 지역사회 코호트 · 16년 추적</p>
+      <p>성격(Type A)·지각된 스트레스와 유전적 위험 점수(wGRS)를 결합해 고혈압 발생을 분석. SEM, GWAS, 생존분석(CoxPH), 기계학습과 SHAP으로 요인별 기여를 정량화.</p>
+    </article>
+
+    <h3 class="group">생체신호·음성 모델</h3>
+    <article class="item">
+      <h4>심전도 이미지 기반 질환 진단</h4>
+      <p class="meta">Biomedical Signal Processing and Control (2025) · 제1저자</p>
+      <p>짧은 심전도 이미지로 COVID-19와 독감을 구분하는 경량 ResNet 모델.</p>
+      <p class="more"><a href="https://github.com/9kwon/COVID-19-and-flu-diagnosis-from-short-ECG">코드</a></p>
+    </article>
+    <article class="item">
+      <h4>시선 동요 기반 스트레스 감지</h4>
+      <p class="meta">IEEE Access (2026) · 공동 제1저자</p>
+      <p>응시 중의 미세한 시선 흔들림을 특징으로 정의해 비접촉 방식으로 스트레스를 감지.</p>
+    </article>
+    <article class="item">
+      <h4>sEMG·IMU 근피로 감지</h4>
+      <p class="meta">Sensors (2025) · 공저</p>
+      <p>근전도와 관성 센서 신호를 CNN-LSTM-Attention 모델로 결합한 근피로 감지.</p>
+    </article>
+    <article class="item">
+      <h4>이종 데이터 융합 정신건강 평가</h4>
+      <p class="meta">Acta Psychologica (2025) · 제1저자</p>
+      <p>자기보고 설문과 실험실 ECG, 14일 웨어러블 기록을 결합해 정신건강 평가의 정확도 향상을 검증.</p>
+    </article>
+    <article class="item">
+      <h4>음성 기반 우울 증상 선별</h4>
+      <p class="meta">심사 중 · 제1저자</p>
+      <p>스마트폰으로 하루 다섯 단어를 녹음해 우울 증상을 선별하는 최소 수집 설계와 실환경 검증.</p>
+      <p class="more"><a href="https://github.com/9kwon/five-word-speech-depression-classification">코드</a></p>
+    </article>
+
+    <h3 class="group">독립 연구 · 에이전트·LLM 하네스</h3>
+    <article class="item">
+      <h4>수반성 상실 경험과 RL 에이전트의 무기력 유사 행동 창발 연구</h4>
+      <p class="meta">2026.10 · 연구 설계 (구현: Claude Code)</p>
+      <p>언어 지식이 없는 최소한의 학습 에이전트에서, 행동과 결과의 연결이 사라진 경험이 이후의 자발적 행동 개시에 남기는 영향을 짝지은 대조군(yoked control) 설계로 관찰.</p>
+    </article>
+    <article class="item">
+      <h4>로컬 병렬 멀티에이전트 하네스</h4>
+      <p class="meta">2026.11 · 직접 설계 (구현: Claude Code)</p>
+      <p>음향·어휘·종단 변동·수면의 네 모달리티를 각각 맡은 로컬 LLM 에이전트와, 도구 검증 게이트·결정적 가중 투표·기권 규칙으로 구성한 정신건강 위험 판정 체계.</p>
+    </article>
+    <article class="item">
+      <h4>임상시험 자격 판정 LLM 하네스</h4>
+      <p class="meta">IEEE ICHI 2027 Patient-Trial Matching Challenge 참가 중 · 설계 (구현: Claude Code)</p>
+      <p>임상시험 선정·제외 기준을 LLM이 실행 가능한 명세로 옮기고 코드가 검증·실행하는 구조와, 비용·시간 한도 아래의 평가(eval) 체계.</p>
+      <p class="more">코드 2027.01 공개 예정</p>
+    </article>
+  </section>
+
+  <section id="publications">
+    <h2>논문</h2>
+    <ol class="pubs">
+      <li><span class="role">제1저자</span> COVID-19 and flu diagnosis from short electrocardiogram images using a residual neural network. <i>Biomedical Signal Processing and Control</i>, 103, 107408 (2025).</li>
+      <li><span class="role">제1저자</span> Enhancing the accuracy of mental health assessments through the integration of self-report and objective measures. <i>Acta Psychologica</i>, 259, 105432 (2025).</li>
+      <li><span class="role">공동 제1저자</span> Gaze Sway-Based Stress Detection: A Non-Contact Approach Using Eye Movement Analysis. <i>IEEE Access</i>, 14, 75975-75991 (2026).</li>
+      <li><span class="role">공저</span> A Multimodal Fatigue Detection System Using sEMG and IMU Signals with a Hybrid CNN-LSTM-Attention Model. <i>Sensors</i>, 25(11), 3309 (2025).</li>
+      <li><span class="role">제1저자</span> Smartphone-based detection of depressive symptoms from five daily spoken words in active-duty police officers: development and internal validation study. <span class="status">심사 중</span></li>
+      <li><span class="role">제1저자</span> A multimodal wearable dataset of police officers with momentary stress reports. <span class="status">투고</span></li>
+    </ol>
+  </section>
+
+  <section id="patents">
+    <h2>특허 출원</h2>
+    <ul class="plain">
+      <li>우울 증상 선별 방법 및 장치 (2026)</li>
+      <li>사용자 심리적 기질 및 업무 환경 정보를 이용한 생체 신호 기반의 개인 맞춤형 스트레스 관리 장치 및 방법 (2026)</li>
+      <li>비접촉식 멀티 모달 센서를 이용한 동물 통증 및 건강 상태 모니터링 시스템 및 방법 (2025)</li>
+      <li>시선 정보를 이용한 스트레스 모니터링 방법 (2024)</li>
+      <li>생체 신호 기반 감염성 호흡기 질환 진단 시스템 (2024)</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="wrap foot">
+  <p>최근 수정 2026-12-19</p>
+</footer>
+
+</body>
+</html>
