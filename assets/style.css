@@ -90,3 +90,14 @@ html[lang="en"] .l-ko { display: none; }
 }
 .langbtn:hover { background: var(--chip); }
 @media print { .langbtn { display: none; } }
+
+/* 프로젝트 분야별 배경색 (포트폴리오 PDF의 목차와 같은 색) */
+:root { --g1: #FDF2E5; --g2: #EAF4FD; --g3: #EEFFF3; --g4: #FFEEF6; }
+@media (prefers-color-scheme: dark) {
+  :root { --g1: #2b241b; --g2: #1a2532; --g3: #18281e; --g4: #2d1c25; }
+}
+.item[class*=" g"] { padding: 12px 16px; border-bottom: 0; border-radius: 8px; margin: 6px 0; }
+.item.g1 { background: var(--g1); }
+.item.g2 { background: var(--g2); }
+.item.g3 { background: var(--g3); }
+.item.g4 { background: var(--g4); }
